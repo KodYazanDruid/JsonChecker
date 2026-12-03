@@ -1,4 +1,4 @@
-# Json Checker
+# Locale Trace
 
 A Visual Studio Code extension that helps you find missing JSON keys referenced in your source code and preview translations directly in the editor.
 

@@ -32,7 +32,10 @@
 		"watch": "tsc -watch -p ./",
 		"pretest": "npm run compile && npm run lint",
 		"lint": "eslint src",
-		"test": "vscode-test"
+		"test": "vscode-test",
+		"build:roslyn": "dotnet publish roslyn/JsonChecker.Roslyn/JsonChecker.Roslyn.csproj -c Release -o server",
+    	"build": "npm run compile && npm run build:roslyn",
+		"package": "npm run build && vsce package"
 	},
 	"devDependencies": {
 		"@types/mocha": "^10.0.10",

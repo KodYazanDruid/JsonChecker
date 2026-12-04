@@ -2,7 +2,7 @@
 	"name": "locale-trace",
 	"displayName": "LocaleTrace",
 	"description": "Analyze source code for missing localization keys and preview translations directly in VS Code.",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"publisher": "sonamorningstar",
 	"repository": {
 		"type": "git",
